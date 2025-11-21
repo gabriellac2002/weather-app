@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --background: hsl(243, 96%, 9%);
+  --foreground: hsl(0, 0%, 100%);
+  --neutral-900: hsl(243, 96%, 9%);
+  --neutral-800: hsl(243, 27%, 20%);
+  --neutral-700: hsl(243, 23%, 24%);
+  --neutral-600: hsl(243, 23%, 30%);
+  --neutral-300: hsl(240, 6%, 70%);
+  --neutral-200: hsl(250, 6%, 84%);
+  --neutral-0: hsl(0, 0%, 100%);
+  --orange-500: hsl(28, 100%, 52%);
+  --blue-500: hsl(233, 67%, 56%);
+  --blue-700: hsl(248, 70%, 36%);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "DM Sans", sans-serif;
+  --font-mono: "DM Sans", monospace;
+  --font-heading: "Bricolage Grotesque", sans-serif;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --background: hsl(243, 96%, 9%);
+    --foreground: hsl(0, 0%, 100%);
+  }
+}
+
+html {
+  font-size: 18px; /* Base font size from style guide */
+}
+
+body {
+  background: var(--neutral-900) !important;
+  color: var(--foreground) !important;
+  font-family: "DM Sans", sans-serif;
+  font-size: 1rem; /* 18px */
+  line-height: 1.6;
+}
+
+/* Override Mantine's default background */
+html,
+body,
+#__next {
+  background-color: hsl(243, 96%, 9%) !important;
+  color: hsl(0, 0%, 100%) !important;
+}
